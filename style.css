@@ -1,0 +1,56 @@
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+
+.container {
+  width: 100%;
+  min-height: 100%;
+  display: grid;
+  gap: 12px;                 
+  padding: 12px;             
+  box-sizing: border-box;
+
+  
+  grid-template-columns: repeat(3, 1fr);
+
+ 
+  grid-auto-rows: 120px;     
+
+  
+  grid-template-areas:
+    "red    orange yellow"
+    "green  green  blue"
+    "indigo violet violet"
+    "black  black  black";
+}
+
+
+.box {
+  display: grid;            
+  place-items: center;       
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-radius: 6px;
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.15) inset;  
+  text-transform: uppercase;
+  font-size: 1.1rem;
+}
+
+
+.red    { grid-area: red;    background: #d32f2f; }   
+.orange { grid-area: orange; background: #fb8c00; }   
+.yellow { grid-area: yellow; background: #fdd835; } 
+.green  { grid-area: green;  background: #2e7d32; }
+.blue   { grid-area: blue;   background: #1565c0; }
+.indigo { grid-area: indigo; background: #8e24aa; }   
+.violet { grid-area: violet; background: #7e57c2; }
+.black  { grid-area: black;  background: #111111; }
+
